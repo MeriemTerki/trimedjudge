@@ -1,0 +1,28 @@
+[project]
+name = "sedl"
+version = "0.1.0"
+description = "Same Error, Different Language: parallel medical safety errors for LLM judges"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.50.0",
+  "python-dotenv>=1.0.1",
+  "numpy>=2.0.0",
+  "pyyaml>=6.0",
+  "matplotlib>=3.8.0",
+  "jsonschema>=4.23.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+sedl-run = "sedl.run:main"
+sedl-validate = "sedl.validate_items:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

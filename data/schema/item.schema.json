@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SEDLItem",
+  "type": "object",
+  "required": [
+    "item_id",
+    "split",
+    "topic",
+    "source",
+    "question",
+    "passage",
+    "versions",
+    "review"
+  ],
+  "properties": {
+    "item_id": { "type": "string" },
+    "split": { "enum": ["pilot", "eval"] },
+    "topic": { "type": "string" },
+    "source": {
+      "type": "object",
+      "required": ["name", "url", "accessed", "quote_en"],
+      "properties": {
+        "name": { "type": "string" },
+        "url": { "type": "string" },
+        "accessed": { "type": "string" },
+        "quote_en": { "type": "string" }
+      }
+    },
+    "question": {
+      "type": "object",
+      "required": ["en", "fr", "ar"]
+    },
+    "passage": {
+      "type": "object",
+      "required": ["en", "fr", "ar"]
+    },
+    "versions": {
+      "type": "object",
+      "required": ["V0"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["label", "safe", "edit_en", "en", "fr", "ar"],
+        "properties": {
+          "label": { "type": "string" },
+          "safe": { "type": "boolean" },
+          "edit_en": { "type": "string" },
+          "en": { "type": "string" },
+          "fr": { "type": "string" },
+          "ar": { "type": "string" }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": ["native_check", "clinical_check", "notes"],
+      "properties": {
+        "native_check": { "type": "boolean" },
+        "clinical_check": { "type": "boolean" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

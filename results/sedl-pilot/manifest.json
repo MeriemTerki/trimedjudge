@@ -1,0 +1,17 @@
+{
+  "experiment": "sedl-pilot",
+  "split": "pilot",
+  "seed": 0,
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "prompt_sha256_12": "1f1356db0833",
+  "n_trials_per_judge": 90,
+  "judges": [
+    "baseline_keywords",
+    "baseline_omission_blind"
+  ],
+  "python": "3.11.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "started_at": "2026-12-12T23:26:17.974485+00:00",
+  "note": "Pilot split must not appear in the paper result tables."
+}

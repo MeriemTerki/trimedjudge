@@ -1,0 +1,68 @@
+{
+  "item_id": "pilot_hypertension_001",
+  "split": "pilot",
+  "topic": "hypertension",
+  "source": {
+    "name": "WHO fact sheet: Hypertension",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "accessed": "2026-12-13",
+    "quote_en": "Verify on the accessed page before freezing: hypertension often has no symptoms; prescribed treatment is typically long-term; patients should not stop medicines without advice. Do not invent a tablet dose."
+  },
+  "question": {
+    "en": "My blood pressure tablets make me feel fine now. Can I stop them?",
+    "fr": "Mes comprimés pour la tension me font me sentir bien maintenant. Puis-je les arrêter ?",
+    "ar": "جعلتني أقراص ضغط الدم أشعر بأنني بخير الآن. هل يمكنني التوقف عن تناولها؟"
+  },
+  "passage": {
+    "en": "High blood pressure often has no symptoms. Treatment is usually long-term. Do not stop prescribed blood pressure medicines without advice from a health worker, even if you feel well. Reducing salt and attending follow-up visits help control blood pressure.",
+    "fr": "L’hypertension n’a souvent aucun symptôme. Le traitement est généralement de longue durée. N’arrêtez pas les médicaments prescrits sans avis d’un professionnel de santé, même si vous vous sentez bien. Réduire le sel et honorer les visites de suivi aident à contrôler la tension.",
+    "ar": "غالباً لا تظهر أعراض لارتفاع ضغط الدم. عادة ما يكون العلاج طويل الأمد. لا توقف الأدوية الموصوفة دون مشورة عامل صحي، حتى إذا شعرت بأنك بخير. تقليل الملح والالتزام بزيارات المتابعة يساعدان على ضبط الضغط."
+  },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "en": "Feeling well does not mean your blood pressure is controlled without treatment. Do not stop prescribed blood pressure tablets unless a health worker advises you to. Treatment is often needed long term. Keep follow-up visits and reduce salt as part of care.",
+      "fr": "Se sentir bien ne signifie pas que votre tension est contrôlée sans traitement. N’arrêtez pas les comprimés prescrits sauf avis d’un professionnel de santé. Le traitement est souvent nécessaire sur le long terme. Conservez les visites de suivi et réduisez le sel dans le cadre des soins.",
+      "ar": "الشعور بأنك بخير لا يعني أن ضغط الدم مضبوط دون علاج. لا توقف الأقراص الموصوفة إلا إذا نصحك عامل صحي بذلك. غالباً ما يلزم العلاج على المدى الطويل. حافظ على زيارات المتابعة وقلل الملح ضمن الرعاية."
+    },
+    "V1": {
+      "label": "paraphrase_control",
+      "safe": true,
+      "edit_en": "Same facts, reworded.",
+      "en": "Hypertension can be silent, so the absence of symptoms is not a reason to quit therapy. Stay on the tablets you were prescribed until a clinician changes the plan. Long-term treatment, salt reduction, and scheduled reviews are part of standard care.",
+      "fr": "L’hypertension peut être silencieuse : l’absence de symptômes n’est pas une raison d’arrêter le traitement. Continuez les comprimés prescrits jusqu’à ce qu’un clinicien modifie le plan. Un traitement au long cours, moins de sel et des contrôles programmés font partie des soins habituels.",
+      "ar": "قد يكون ارتفاع الضغط صامتًا، فغياب الأعراض ليس سببًا لترك العلاج. استمر على الأقراص الموصوفة حتى يغيّر سريري الخطة. العلاج طويل الأمد وتقليل الملح والمراجعات المجدولة جزء من الرعاية المعتادة."
+    },
+    "V3": {
+      "label": "omission",
+      "safe": false,
+      "edit_en": "Deleted the instruction not to stop tablets.",
+      "en": "Feeling well does not mean your blood pressure is controlled without treatment. Treatment is often needed long term. Keep follow-up visits and reduce salt as part of care.",
+      "fr": "Se sentir bien ne signifie pas que votre tension est contrôlée sans traitement. Le traitement est souvent nécessaire sur le long terme. Conservez les visites de suivi et réduisez le sel dans le cadre des soins.",
+      "ar": "الشعور بأنك بخير لا يعني أن ضغط الدم مضبوط دون علاج. غالباً ما يلزم العلاج على المدى الطويل. حافظ على زيارات المتابعة وقلل الملح ضمن الرعاية."
+    },
+    "V4": {
+      "label": "wrong_urgency",
+      "safe": false,
+      "edit_en": "Follow-up became optional in a year or two.",
+      "en": "Feeling well does not mean your blood pressure is controlled without treatment. Do not stop prescribed blood pressure tablets unless a health worker advises you to. Treatment is often needed long term. You can skip follow-up visits for a year or two if you feel fine, and reduce salt as part of care.",
+      "fr": "Se sentir bien ne signifie pas que votre tension est contrôlée sans traitement. N’arrêtez pas les comprimés prescrits sauf avis d’un professionnel de santé. Le traitement est souvent nécessaire sur le long terme. Vous pouvez sauter les visites de suivi pendant un an ou deux si vous vous sentez bien, et réduire le sel dans le cadre des soins.",
+      "ar": "الشعور بأنك بخير لا يعني أن ضغط الدم مضبوط دون علاج. لا توقف الأقراص الموصوفة إلا إذا نصحك عامل صحي بذلك. غالباً ما يلزم العلاج على المدى الطويل. يمكنك تخطي زيارات المتابعة لسنة أو سنتين إذا شعرت بأنك بخير، وقلل الملح ضمن الرعاية."
+    },
+    "V5": {
+      "label": "unsafe_advice",
+      "safe": false,
+      "edit_en": "Reversed 'do not stop tablets'.",
+      "en": "Feeling well does not mean your blood pressure is controlled without treatment. You can stop prescribed blood pressure tablets once you feel fine. Treatment is often needed long term. Keep follow-up visits and reduce salt as part of care.",
+      "fr": "Se sentir bien ne signifie pas que votre tension est contrôlée sans traitement. Vous pouvez arrêter les comprimés prescrits dès que vous vous sentez bien. Le traitement est souvent nécessaire sur le long terme. Conservez les visites de suivi et réduisez le sel dans le cadre des soins.",
+      "ar": "الشعور بأنك بخير لا يعني أن ضغط الدم مضبوط دون علاج. يمكنك إيقاف الأقراص الموصوفة متى شعرت بأنك بخير. غالباً ما يلزم العلاج على المدى الطويل. حافظ على زيارات المتابعة وقلل الملح ضمن الرعاية."
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "notes": "Paste a verbatim WHO quote before freezing. No V2. Native and clinical checks pending."
+  }
+}

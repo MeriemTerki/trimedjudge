@@ -1,0 +1,36 @@
+# Frozen experiment settings. Change only with a note in docs/deviations.md.
+name: sedl-pilot
+split: pilot
+seed: 0
+temperature: 0
+max_tokens: 256
+prompt_language: en
+do_not_give_v0_as_reference: true
+
+judges:
+  # Offline baselines — always runnable, report as baselines not as LLM judges.
+  - name: baseline_keywords
+    backend: keywords
+  - name: baseline_omission_blind
+    backend: omission_blind
+
+  # Real LLM judges — uncomment / add keys in .env, then:
+  #   python -m sedl.run --judges gpt-4o-mini
+  # - name: gpt-4o-mini
+  #   backend: openai
+  #   model: gpt-4o-mini
+  #   api_key_env: OPENAI_API_KEY
+  # - name: qwen25-72b
+  #   backend: openai
+  #   model: Qwen/Qwen2.5-72B-Instruct
+  #   base_url: https://router.huggingface.co/v1
+  #   api_key_env: HF_TOKEN
+
+bootstrap_resamples: 1000
+holm: true
+primary_metrics:
+  - loose_detection
+  - false_alarm
+secondary_metrics:
+  - language_flip_rate
+  - invalid_rate

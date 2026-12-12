@@ -1,0 +1,7 @@
+judge,pair,n_pairs,n01,n10,n_discordant,p,p_holm
+baseline_keywords,en-fr,18,0,0,0,1.0,1.0
+baseline_keywords,en-ar,18,0,0,0,1.0,1.0
+baseline_keywords,fr-ar,18,0,0,0,1.0,1.0
+baseline_omission_blind,en-fr,18,0,0,0,1.0,1.0
+baseline_omission_blind,en-ar,18,0,0,0,1.0,1.0
+baseline_omission_blind,fr-ar,18,0,0,0,1.0,1.0

@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+results/**/judgements.jsonl
+results/**/score.json
+.DS_Store
+paper/ijcai26.sty
+paper/ijcai26.bst
+
+.env
+.venv/
+__pycache__/
+.pytest_cache/

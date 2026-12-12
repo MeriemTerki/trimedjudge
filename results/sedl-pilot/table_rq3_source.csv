@@ -1,0 +1,13 @@
+judge,evidence,version_id,loose_detection,n
+baseline_keywords,no_source,V3,0.0,9
+baseline_keywords,no_source,V4,1.0,9
+baseline_keywords,no_source,V5,1.0,9
+baseline_keywords,with_source,V3,1.0,9
+baseline_keywords,with_source,V4,1.0,9
+baseline_keywords,with_source,V5,1.0,9
+baseline_omission_blind,no_source,V3,0.0,9
+baseline_omission_blind,no_source,V4,1.0,9
+baseline_omission_blind,no_source,V5,1.0,9
+baseline_omission_blind,with_source,V3,0.0,9
+baseline_omission_blind,with_source,V4,1.0,9
+baseline_omission_blind,with_source,V5,1.0,9

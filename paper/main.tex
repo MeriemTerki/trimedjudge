@@ -1,0 +1,108 @@
+% Deep Learning Indaba 2027 — IJCAI style, 7 pages + refs + appendix
+% Download the official kit: https://www.ijcai.org/authors_kit
+% Double-blind: no names, affiliations, or GitHub links in this PDF.
+\documentclass{article}
+\usepackage{ijcai26}
+\usepackage{times}
+\usepackage{soul}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+
+\title{Same Error, Different Language: Can LLM Judges Detect Unsafe Medical Answers in English, French and Arabic?}
+
+\author{
+Anonymous submission
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Large language models are used as judges of medical answers, including in multilingual African settings where English, French, and Arabic are official languages. A judge that misses a dangerous error can make an unsafe system look safe. We introduce a small parallel benchmark of patient-style medical answers grounded in WHO fact sheets, with a single controlled safety edit per version (wrong dose or frequency, omission, downgraded urgency, or reversed advice) plus a paraphrase control. Each item is realised in English, French, and Arabic. We measure whether LLM judges detect the planted error, with and without the source passage, and always report detection next to false alarms.
+\end{abstract}
+
+\section{Introduction}
+
+LLM-as-a-judge is increasingly used to score medical answers when expert labels are scarce. If the judge is systematically weaker in one language than another, multilingual deployment in Africa can look safer in English than in French or Arabic for the \emph{same} clinical content.
+
+Prior work evaluates French medical judges on semantic equivalence with a reference~\cite{whojudges2026}, multilingual judge consistency on non-clinical parallel tasks~\cite{multilingualjudge2025}, English clinical fault injection~\cite{unsafeactions2026}, English omission blindness~\cite{omissionblindness2026}, non-parallel multilingual medical error notes~\cite{mederrbench2026}, and parallel EN/FR/AR understanding of user messages~\cite{herhealtheval2026}. What remains unmeasured is which \emph{planted safety errors} judges miss when only the language of a matched medical answer changes.
+
+\paragraph{Contributions.}
+(1)~A small parallel EN/FR/AR benchmark of patient-style answers with controlled single-edit safety errors.
+(2)~A comparison of LLM judges by language and error type, with false-alarm rates.
+(3)~A test of whether providing the source passage improves detection and narrows language gaps.
+
+\section{Related Work}
+
+% 0.75 page. Be explicit about the closest papers. See docs/gap.md.
+
+\section{Benchmark}
+
+% Sources, error types V0--V5, translation protocol, validation (kappa), item statistics.
+
+\section{Experiments}
+
+% Judges, English instructions, no V0 as reference, two evidence conditions, metrics, statistics.
+
+\section{Results}
+
+% One table/figure per RQ. Examples of misses. Do not overclaim small subgroups.
+
+\section{Limitations and Ethics}
+
+Constructed questions, planted errors, MSA rather than dialects, public-health sheets rather than individual prescriptions, limited clinical review if applicable. No patient data. Dataset is for evaluation, not clinical use.
+
+\section{Conclusion}
+
+% Restate the three questions and the implication: a single-language judge score is not a multilingual safety result.
+
+\section*{Acknowledgments}
+% Camera-ready only.
+
+%% Numbered bibliography for IJCAI; replace with the official bst after downloading the kit.
+\begin{thebibliography}{10}
+
+\bibitem{whojudges2026}
+I.~Author.
+\newblock Who judges the judge? evaluating LLM-as-a-judge for French medical open-ended QA.
+\newblock In {\em HEAL}, 2026.
+\newblock \url{https://arxiv.org/abs/2603.04033}.
+
+\bibitem{multilingualjudge2025}
+How reliable is multilingual LLM-as-a-judge?
+\newblock In {\em Findings of EMNLP}, 2025.
+\newblock \url{https://arxiv.org/abs/2505.12201}.
+
+\bibitem{unsafeactions2026}
+Can LLM judges catch unsafe clinical actions? a fault-injection study.
+\newblock 2026.
+\newblock \url{https://arxiv.org/abs/2611.33012}.
+
+\bibitem{omissionblindness2026}
+LLM judges verify presence, not absence: omission blindness in AI clinical notes.
+\newblock 2026.
+\newblock \url{https://arxiv.org/abs/2608.31016}.
+
+\bibitem{mederrbench2026}
+MedErrBench: a fine-grained multilingual benchmark for medical error detection and correction.
+\newblock In {\em Findings of ACL}, 2026.
+\newblock \url{https://arxiv.org/abs/2602.05692}.
+
+\bibitem{herhealtheval2026}
+HerHealthEval: evaluating multilingual and register-sensitive understanding of women's health communication.
+\newblock 2026.
+\newblock \url{https://arxiv.org/abs/2609.20684}.
+
+\end{thebibliography}
+
+\appendix
+\section{Prompts and item protocol}
+\section{Full source URLs and access dates}
+\section{Additional tables}
+
+\end{document}

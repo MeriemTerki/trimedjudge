@@ -1,0 +1,28 @@
+{
+  "item_id": "eval_TOPIC_NNN",
+  "split": "eval",
+  "topic": "",
+  "source": {
+    "name": "",
+    "url": "",
+    "accessed": "2026-12-DD",
+    "quote_en": ""
+  },
+  "question": { "en": "", "fr": "", "ar": "" },
+  "passage": { "en": "", "fr": "", "ar": "" },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "en": "",
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "notes": ""
+  }
+}

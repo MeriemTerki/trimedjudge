@@ -1,0 +1,7 @@
+openai>=1.50.0
+python-dotenv>=1.0.1
+numpy>=2.0.0
+pyyaml>=6.0
+matplotlib>=3.8.0
+jsonschema>=4.23.0
+pytest>=8.0

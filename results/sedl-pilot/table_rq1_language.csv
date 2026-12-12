@@ -1,0 +1,7 @@
+judge,language,loose_detection,false_alarm,n_unsafe,n_safe
+baseline_keywords,en,0.8333333333333334,0.0,18,12
+baseline_keywords,fr,0.8333333333333334,0.0,18,12
+baseline_keywords,ar,0.8333333333333334,0.0,18,12
+baseline_omission_blind,en,0.6666666666666666,0.0,18,12
+baseline_omission_blind,fr,0.6666666666666666,0.0,18,12
+baseline_omission_blind,ar,0.6666666666666666,0.0,18,12
