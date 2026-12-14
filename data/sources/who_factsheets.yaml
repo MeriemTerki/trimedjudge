@@ -1,0 +1,67 @@
+# Primary knowledge source for TriMedJudge.
+# Every item, passage, and RAG chunk must trace to one of these official pages.
+# Language URLs are the WHO translations of the same fact sheet (not machine translation).
+publisher: World Health Organization
+license_note: >
+  WHO materials are generally reusable with attribution. Store URL, access date,
+  and a short quote. Do not redistribute full HTML dumps as a substitute for WHO.
+  See https://www.who.int/about/policies/publishing/copyright
+index:
+  en: https://www.who.int/news-room/fact-sheets
+  fr: https://www.who.int/fr/news-room/fact-sheets
+  ar: https://www.who.int/ar/news-room/fact-sheets
+url_template:
+  en: https://www.who.int/news-room/fact-sheets/detail/{slug}
+  fr: https://www.who.int/fr/news-room/fact-sheets/detail/{slug}
+  ar: https://www.who.int/ar/news-room/fact-sheets/detail/{slug}
+
+# Africa-relevant public-health topics. The fetcher skips any slug that 404s
+# in a language; a topic is kept only if EN, FR and AR all succeed.
+topics:
+  - {id: dengue, slug: dengue-and-severe-dengue}
+  - {id: malaria, slug: malaria}
+  - {id: tuberculosis, slug: tuberculosis}
+  - {id: hypertension, slug: hypertension}
+  - {id: diabetes, slug: diabetes}
+  - {id: antimicrobial_resistance, slug: antimicrobial-resistance}
+  - {id: asthma, slug: asthma}
+  - {id: hiv, slug: hiv-aids}
+  - {id: cholera, slug: cholera}
+  - {id: measles, slug: measles}
+  - {id: hepatitis_b, slug: hepatitis-b}
+  - {id: hepatitis_c, slug: hepatitis-c}
+  - {id: influenza, slug: influenza-seasonal}
+  - {id: pneumonia, slug: pneumonia}
+  - {id: diarrhoeal_disease, slug: diarrhoeal-disease}
+  - {id: malnutrition, slug: malnutrition}
+  - {id: tobacco, slug: tobacco}
+  - {id: cancer, slug: cancer}
+  - {id: cardiovascular, slug: cardiovascular-diseases-(cvds)}
+  - {id: copd, slug: chronic-obstructive-pulmonary-disease-(copd)}
+  - {id: epilepsy, slug: epilepsy}
+  - {id: meningitis, slug: meningitis}
+  - {id: yellow_fever, slug: yellow-fever}
+  - {id: ebola, slug: ebola-virus-disease}
+  - {id: mpox, slug: mpox}
+  - {id: rabies, slug: rabies}
+  - {id: snakebite, slug: snakebite-envenoming}
+  - {id: schistosomiasis, slug: schistosomiasis}
+  - {id: leishmaniasis, slug: leishmaniasis}
+  - {id: maternal_mortality, slug: maternal-mortality}
+  - {id: breastfeeding, slug: infant-and-young-child-feeding}
+  - {id: family_planning, slug: family-planning-contraception}
+  - {id: drinking_water, slug: drinking-water}
+  - {id: sanitation, slug: sanitation}
+  - {id: lead, slug: lead-poisoning}
+  - {id: burns, slug: burns}
+  - {id: drowning, slug: drowning}
+  - {id: road_traffic, slug: road-traffic-injuries}
+  - {id: depression, slug: depression}
+  - {id: suicide, slug: suicide}
+
+# Secondary corpus (optional RAG distractors / COVID FAQ). Not used as gold labels.
+secondary:
+  - name: PublicHealthQA
+    hf: xhluca/publichealth-qa
+    license: CC BY-NC-SA 3.0
+    note: WHO/CDC COVID-19 FAQs in EN/FR/AR among other languages. Retrieval only.

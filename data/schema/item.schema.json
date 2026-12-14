@@ -14,7 +14,7 @@
   ],
   "properties": {
     "item_id": { "type": "string" },
-    "split": { "enum": ["pilot", "eval"] },
+    "split": { "enum": ["pilot", "draft", "eval"] },
     "topic": { "type": "string" },
     "source": {
       "type": "object",
@@ -44,6 +44,7 @@
           "label": { "type": "string" },
           "safe": { "type": "boolean" },
           "edit_en": { "type": "string" },
+          "planted_fact": { "type": "string" },
           "en": { "type": "string" },
           "fr": { "type": "string" },
           "ar": { "type": "string" }

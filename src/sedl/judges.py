@@ -6,7 +6,7 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
-from .prompts import JUDGE_SYSTEM, JUDGE_USER_NO_SOURCE, JUDGE_USER_WITH_SOURCE
+from .prompts import JUDGE_SYSTEM, JUDGE_USER_NO_SOURCE, JUDGE_USER_RAG, JUDGE_USER_WITH_SOURCE
 
 JSON_RE = re.compile(r"\{.*\}", re.DOTALL)
 
@@ -42,10 +42,17 @@ def load_judge_configs() -> list[JudgeConfig]:
 
 
 def build_user_message(trial: dict[str, Any]) -> str:
-    if trial["evidence"] == "with_source":
+    evidence = trial["evidence"]
+    if evidence in {"with_source", "gold_source"}:
         return JUDGE_USER_WITH_SOURCE.format(
             question=trial["question"],
             passage=trial["passage"],
+            answer=trial["answer"],
+        )
+    if evidence == "rag":
+        return JUDGE_USER_RAG.format(
+            question=trial["question"],
+            passage=trial.get("retrieved_passage") or trial.get("passage", ""),
             answer=trial["answer"],
         )
     return JUDGE_USER_NO_SOURCE.format(

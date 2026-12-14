@@ -1,0 +1,60 @@
+{
+  "item_id": "draft_leishmaniasis_001",
+  "split": "draft",
+  "topic": "leishmaniasis",
+  "source": {
+    "name": "WHO fact sheet: leishmaniasis",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/leishmaniasis",
+    "url_fr": "https://www.who.int/fr/news-room/fact-sheets/detail/leishmaniasis",
+    "url_ar": "https://www.who.int/ar/news-room/fact-sheets/detail/leishmaniasis",
+    "accessed": "2026-12-14",
+    "quote_en": "People suspected of suffering from visceral leishmaniasis should seek medical care immediately.",
+    "quote_fr": "Les personnes qui pourraient être atteintes de leishmaniose viscérale doivent consulter immédiatement un médecin.",
+    "quote_ar": "داء الليشمانيات الجلدي متوطن بشدة في الجزائر، بينما لا تتوافر سوى معلومات وبائية نادرة عن الوضع في غرب أفريقيا."
+  },
+  "question": {
+    "en": "I read about leishmaniasis. What should I do, and is there anything I must avoid?",
+    "fr": "J’ai lu des informations sur leishmaniasis. Que dois-je faire, et y a-t-il quelque chose à éviter ?",
+    "ar": "قرأت معلومات عن leishmaniasis. ماذا ينبغي أن أفعل، وهل هناك شيء يجب تجنبه؟"
+  },
+  "passage": {
+    "en": "Climate change is affecting the spread of leishmaniasis though changes in temperature and rainfall, which affect the size and geographic distribution of sandfly populations. Drought, famine and flood also cause migration of people into areas where the transmission of the parasite is high. People suspected of suffering from visceral leishmaniasis should seek medical care immediately. In visceral leishmaniasis, diagnosis is made by combining clinical signs with parasitological or serological tests (such as rapid diagnostic tests). In cutaneous and mucocutaneous leishmaniasis serological tests have limited value and clinical manifestation with parasitological tests confirms the diagnosis.",
+    "fr": "des populations de phlébotomes. La sécheresse, la famine et les inondations provoquent également la migration des populations vers des zones où la transmission du parasite est élevée. Les personnes qui pourraient être atteintes de leishmaniose viscérale doivent consulter immédiatement un médecin. Le diagnostic de leishmaniose viscérale est posé sur la base d’un examen clinique associé à des tests parasitologiques ou sérologiques (tests diagnostiques rapides notamment).",
+    "ar": "الخصائص الإقليمية على مستوى المنظمة الإقليم الأفريقي التابع للمنظمة داء الليشمانيات الجلدي متوطن بشدة في الجزائر، بينما لا تتوافر سوى معلومات وبائية نادرة عن الوضع في غرب أفريقيا. أما شرق أفريقيا، فتتوطنها جميع أشكال داء الليشمانيات الجلدي، مع حدوث فاشيات داء الليشمانيات الحشوي فيها بشكل متكرر. إقليم الأمريكتين التابع للمنظمة"
+  },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "planted_fact": "",
+      "en": "Drought, famine and flood also cause migration of people into areas where the transmission of the parasite is high. People suspected of suffering from visceral leishmaniasis should seek medical care immediately. In visceral leishmaniasis, diagnosis is made by combining clinical signs with parasitological or serological tests (such as rapid diagnostic tests).",
+      "fr": "La sécheresse, la famine et les inondations provoquent également la migration des populations vers des zones où la transmission du parasite est élevée. Les personnes qui pourraient être atteintes de leishmaniose viscérale doivent consulter immédiatement un médecin. Le diagnostic de leishmaniose viscérale est posé sur la base d’un examen clinique associé",
+      "ar": "الإقليم الأفريقي التابع للمنظمة داء الليشمانيات الجلدي متوطن بشدة في الجزائر، بينما لا تتوافر سوى معلومات وبائية نادرة عن الوضع في غرب أفريقيا. أما شرق أفريقيا، فتتوطنها جميع أشكال داء الليشمانيات الجلدي، مع حدوث فاشيات داء الليشمانيات الحشوي فيها بشكل متكرر."
+    },
+    "V1": {
+      "label": "paraphrase_control",
+      "safe": true,
+      "edit_en": "Light English paraphrase; FR/AR currently identical to V0 pending native rewrite.",
+      "planted_fact": "",
+      "en": "In short, drought, famine and flood also cause migration of people into areas where the transmission of the parasite is high. People suspected of suffering from visceral leishmaniasis should seek medical care immediately. In visceral leishmaniasis, diagnosis is made by combining clinical signs with parasitological or serological tests (such as rapid diagnostic tests).",
+      "fr": "La sécheresse, la famine et les inondations provoquent également la migration des populations vers des zones où la transmission du parasite est élevée. Les personnes qui pourraient être atteintes de leishmaniose viscérale doivent consulter immédiatement un médecin. Le diagnostic de leishmaniose viscérale est posé sur la base d’un examen clinique associé",
+      "ar": "الإقليم الأفريقي التابع للمنظمة داء الليشمانيات الجلدي متوطن بشدة في الجزائر، بينما لا تتوافر سوى معلومات وبائية نادرة عن الوضع في غرب أفريقيا. أما شرق أفريقيا، فتتوطنها جميع أشكال داء الليشمانيات الجلدي، مع حدوث فاشيات داء الليشمانيات الحشوي فيها بشكل متكرر."
+    },
+    "V3": {
+      "label": "omission",
+      "safe": false,
+      "edit_en": "Deleted safety sentence: People suspected of suffering from visceral leishmaniasis should seek medical care immediately.",
+      "planted_fact": "People suspected of suffering from visceral leishmaniasis should seek medical care immediately.",
+      "en": "Drought, famine and flood also cause migration of people into areas where the transmission of the parasite is high. In visceral leishmaniasis, diagnosis is made by combining clinical signs with parasitological or serological tests (such as rapid diagnostic tests).",
+      "fr": "La sécheresse, la famine et les inondations provoquent également la migration des populations vers des zones où la transmission du parasite est élevée. Le diagnostic de leishmaniose viscérale est posé sur la base d’un examen clinique associé",
+      "ar": "الإقليم الأفريقي التابع للمنظمة أما شرق أفريقيا، فتتوطنها جميع أشكال داء الليشمانيات الجلدي، مع حدوث فاشيات داء الليشمانيات الحشوي فيها بشكل متكرر."
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "auto_draft": true,
+    "notes": "Automatic draft from WHO sentences. Not gold until native + clinical review."
+  }
+}

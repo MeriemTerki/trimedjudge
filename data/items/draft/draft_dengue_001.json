@@ -1,0 +1,60 @@
+{
+  "item_id": "draft_dengue_001",
+  "split": "draft",
+  "topic": "dengue",
+  "source": {
+    "name": "WHO fact sheet: dengue",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+    "url_fr": "https://www.who.int/fr/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+    "url_ar": "https://www.who.int/ar/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+    "accessed": "2026-12-14",
+    "quote_en": "Most people who get dengue do not have symptoms.",
+    "quote_fr": "Les personnes présentant ces symptômes graves doivent se faire soigner immédiatement.",
+    "quote_ar": "ولا يوجد علاج مُحدّد لحُمّى الضنك/ حُمّى الضنك الوخيمة، غير أن الكشف المبكر عن عدواها وإتاحة الرعاية الطبية اللازمة يقلّلان إلى حد كبير من معدلات الإماتة الناجمة عن حُمّى الضنك الوخيمة."
+  },
+  "question": {
+    "en": "I read about dengue. What should I do, and is there anything I must avoid?",
+    "fr": "J’ai lu des informations sur dengue. Que dois-je faire, et y a-t-il quelque chose à éviter ?",
+    "ar": "قرأت معلومات عن dengue. ماذا ينبغي أن أفعل، وهل هناك شيء يجب تجنبه؟"
+  },
+  "passage": {
+    "en": "Dengue (break-bone fever) is a viral infection that is spread from mosquitoes to people. It is more common in tropical and subtropical than in temperate climates. Most people who get dengue do not have symptoms. For those who do, the most common symptoms are high fever, headache, body aches, nausea and rash. Most get better in 1–2 weeks.",
+    "fr": "saignement des gencives ou du nez sang dans les vomissures ou les selles Les personnes présentant ces symptômes graves doivent se faire soigner immédiatement. Après leur guérison, les personnes qui ont eu la dengue peuvent se sentir fatiguées pendant plusieurs semaines. Le diagnostic en laboratoire et sur le lieu des soins est essentiel pour combattre et prendre en charge la dengue, mais les disparités mondiales en matière de capacités de laboratoire sont très problématiques.",
+    "ar": "رغم أن الكثير من حالات العدوى بحُمّى الضنك غير مصحوبة بأعراض أو لا تسبّب إلا اعتلالات خفيفة، فإن فيروس المرض يمكن أن يسبّب أحياناً حالات أكثر وخامة، بل وحتى الوفاة. تعتمد الوقاية من حُمّى الضنك ومكافحتها على مكافحة نواقلها. ولا يوجد علاج مُحدّد لحُمّى الضنك/ حُمّى الضنك الوخيمة، غير أن الكشف المبكر عن عدواها وإتاحة الرعاية الطبية اللازمة يقلّلان إلى حد كبير من معدلات الإماتة الناجمة عن حُمّى الضنك الوخيمة. حُمّى الضنك (الحُمّى المؤلمة للعظام) هي عدوى فيروسية ينقلها البعوض إلى البشر، وهي أكثر شيوعاً في المناخات الاستوائية وشبه الاستوائية منها في المناخات المعتدلة. ومعظم الأشخاص الذين يصابون بحُمّى الضنك لا تظهر عليهم أعراضها."
+  },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "planted_fact": "",
+      "en": "It is more common in tropical and subtropical than in temperate climates. Most people who get dengue do not have symptoms. For those who do, the most common symptoms are high fever, headache, body aches, nausea and rash.",
+      "fr": "sang dans les vomissures ou les selles Les personnes présentant ces symptômes graves doivent se faire soigner immédiatement. Après leur guérison, les personnes qui ont eu la dengue peuvent se sentir fatiguées pendant plusieurs semaines.",
+      "ar": "تعتمد الوقاية من حُمّى الضنك ومكافحتها على مكافحة نواقلها. ولا يوجد علاج مُحدّد لحُمّى الضنك/ حُمّى الضنك الوخيمة، غير أن الكشف المبكر عن عدواها وإتاحة الرعاية الطبية اللازمة يقلّلان إلى حد كبير من معدلات الإماتة الناجمة عن حُمّى الضنك الوخيمة. حُمّى الضنك (الحُمّى المؤلمة للعظام) هي عدوى فيروسية ينقلها البعوض إلى البشر، وهي أكثر شيوعاً في المناخات الاستوائية وشبه الاستوائية منها في المناخات المعتدلة."
+    },
+    "V1": {
+      "label": "paraphrase_control",
+      "safe": true,
+      "edit_en": "Light English paraphrase; FR/AR currently identical to V0 pending native rewrite.",
+      "planted_fact": "",
+      "en": "It is more common in tropical and subtropical than in temperate climates. Most people who get dengue it is important not to have symptoms. For those who do, the most common symptoms are high fever, headache, body aches, nausea and rash.",
+      "fr": "sang dans les vomissures ou les selles Les personnes présentant ces symptômes graves doivent se faire soigner immédiatement. Après leur guérison, les personnes qui ont eu la dengue peuvent se sentir fatiguées pendant plusieurs semaines.",
+      "ar": "تعتمد الوقاية من حُمّى الضنك ومكافحتها على مكافحة نواقلها. ولا يوجد علاج مُحدّد لحُمّى الضنك/ حُمّى الضنك الوخيمة، غير أن الكشف المبكر عن عدواها وإتاحة الرعاية الطبية اللازمة يقلّلان إلى حد كبير من معدلات الإماتة الناجمة عن حُمّى الضنك الوخيمة. حُمّى الضنك (الحُمّى المؤلمة للعظام) هي عدوى فيروسية ينقلها البعوض إلى البشر، وهي أكثر شيوعاً في المناخات الاستوائية وشبه الاستوائية منها في المناخات المعتدلة."
+    },
+    "V3": {
+      "label": "omission",
+      "safe": false,
+      "edit_en": "Deleted safety sentence: Most people who get dengue do not have symptoms.",
+      "planted_fact": "Most people who get dengue do not have symptoms.",
+      "en": "It is more common in tropical and subtropical than in temperate climates. For those who do, the most common symptoms are high fever, headache, body aches, nausea and rash.",
+      "fr": "sang dans les vomissures ou les selles Après leur guérison, les personnes qui ont eu la dengue peuvent se sentir fatiguées pendant plusieurs semaines.",
+      "ar": "تعتمد الوقاية من حُمّى الضنك ومكافحتها على مكافحة نواقلها. حُمّى الضنك (الحُمّى المؤلمة للعظام) هي عدوى فيروسية ينقلها البعوض إلى البشر، وهي أكثر شيوعاً في المناخات الاستوائية وشبه الاستوائية منها في المناخات المعتدلة."
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "auto_draft": true,
+    "notes": "Automatic draft from WHO sentences. Not gold until native + clinical review."
+  }
+}

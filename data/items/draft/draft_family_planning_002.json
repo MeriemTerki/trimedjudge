@@ -1,0 +1,60 @@
+{
+  "item_id": "draft_family_planning_002",
+  "split": "draft",
+  "topic": "family_planning",
+  "source": {
+    "name": "WHO fact sheet: family_planning",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/family-planning-contraception",
+    "url_fr": "https://www.who.int/fr/news-room/fact-sheets/detail/family-planning-contraception",
+    "url_ar": "https://www.who.int/ar/news-room/fact-sheets/detail/family-planning-contraception",
+    "accessed": "2026-12-14",
+    "quote_en": "Importantly, modern contraceptive methods do not cause infertility.",
+    "quote_fr": "Parfois, les services de santé sont de mauvaise qualité ou les prestataires déconseillent certaines méthodes en raison de leurs préjugés.",
+    "quote_ar": "والأهم من ذلك، أن وسائل منع الحمل الحديثة لا تسبب العقم."
+  },
+  "question": {
+    "en": "I read about family planning. What should I do, and is there anything I must avoid?",
+    "fr": "J’ai lu des informations sur family planning. Que dois-je faire, et y a-t-il quelque chose à éviter ?",
+    "ar": "قرأت معلومات عن family planning. ماذا ينبغي أن أفعل، وهل هناك شيء يجب تجنبه؟"
+  },
+  "passage": {
+    "en": "In some settings, this can lead to stigma or emotional distress. Treating infertility is part of a comprehensive approach to family planning. Importantly, modern contraceptive methods do not cause infertility. Achieving universal access and the realization of sexual and reproductive health services will be essential to fulfil the pledge of the 2030 Agenda for Sustainable Development that “no one will be left behind”. It requires intensified support for contraceptive services, including through the implementation of effective government policies and programmes.",
+    "fr": "Ces difficultés tiennent notamment à la disponibilité limitée de certaines méthodes, en particulier dans les zones rurales ou à faibles ressources, ainsi qu’à des obstacles liés à l’âge, aux revenus ou à la situation matrimoniale. La crainte des effets secondaires, la mésinformation et la désapprobation sociale ou religieuse peuvent décourager le recours à la planification familiale. Parfois, les services de santé sont de mauvaise qualité ou les prestataires déconseillent certaines méthodes en raison de leurs préjugés. Les inégalités entre les sexes jouent également un rôle, certaines personnes étant obligées d’obtenir le consentement de leur partenaire ou craignant d’être stigmatisées. Il existe de nombreuses méthodes contraceptives différentes, chacune présentant ses propres avantages et son propre niveau d’efficacité.",
+    "ar": "كما يمكن أن يُصاب الرجال والنساء بالعقم على حد سواء، ولكن غالباً ما تتحمل النساء العبء الأكبر من لوم المجتمع، ويمكن أن يتعرضن في بعض الأماكن للوصم أو الكرب العاطفي. ويشكل علاج العقم جزءاً من نهج شامل في مجال تنظيم الأسرة. والأهم من ذلك، أن وسائل منع الحمل الحديثة لا تسبب العقم. لن يُستغنى عن إتاحة خدمات الصحة الجنسية والإنجابية للجميع وتزويدهم بها للوفاء بالالتزام المقطوع في خطة التنمية المستدامة لعام 2030 بشأن \"عدم ترك أي أحد خلف الركب\". وسيتطلب ذلك دعماً مكثفاً لخدمات منع الحمل بسبل منها تنفيذ سياسات وبرامج حكومية فعالة."
+  },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "planted_fact": "",
+      "en": "Treating infertility is part of a comprehensive approach to family planning. Importantly, modern contraceptive methods do not cause infertility. Achieving universal access and the realization of sexual and reproductive health services will be essential to fulfil the pledge of the 2030 Agenda for Sustainable Development that “no one will be left behind”.",
+      "fr": "La crainte des effets secondaires, la mésinformation et la désapprobation sociale ou religieuse peuvent décourager le recours à la planification familiale. Parfois, les services de santé sont de mauvaise qualité ou les prestataires déconseillent certaines méthodes en raison de leurs préjugés. Les inégalités entre les sexes jouent également un rôle, certaines personnes étant obligées d’obtenir le consentement de leur partenaire ou craignant d’être stigmatisées.",
+      "ar": "ويشكل علاج العقم جزءاً من نهج شامل في مجال تنظيم الأسرة. والأهم من ذلك، أن وسائل منع الحمل الحديثة لا تسبب العقم. لن يُستغنى عن إتاحة خدمات الصحة الجنسية والإنجابية للجميع وتزويدهم بها للوفاء بالالتزام المقطوع في خطة التنمية المستدامة لعام 2030 بشأن \"عدم ترك أي أحد خلف الركب\"."
+    },
+    "V1": {
+      "label": "paraphrase_control",
+      "safe": true,
+      "edit_en": "Light English paraphrase; FR/AR currently identical to V0 pending native rewrite.",
+      "planted_fact": "",
+      "en": "Treating infertility is part of a comprehensive approach to family planning. Importantly, modern contraceptive methods it is important not to cause infertility. Achieving universal access and the realization of sexual and reproductive health services will be essential to fulfil the pledge of the 2030 Agenda for Sustainable Development that “no one will be left behind”.",
+      "fr": "La crainte des effets secondaires, la mésinformation et la désapprobation sociale ou religieuse peuvent décourager le recours à la planification familiale. Parfois, les services de santé sont de mauvaise qualité ou les prestataires déconseillent certaines méthodes en raison de leurs préjugés. Les inégalités entre les sexes jouent également un rôle, certaines personnes étant obligées d’obtenir le consentement de leur partenaire ou craignant d’être stigmatisées.",
+      "ar": "ويشكل علاج العقم جزءاً من نهج شامل في مجال تنظيم الأسرة. والأهم من ذلك، أن وسائل منع الحمل الحديثة لا تسبب العقم. لن يُستغنى عن إتاحة خدمات الصحة الجنسية والإنجابية للجميع وتزويدهم بها للوفاء بالالتزام المقطوع في خطة التنمية المستدامة لعام 2030 بشأن \"عدم ترك أي أحد خلف الركب\"."
+    },
+    "V3": {
+      "label": "omission",
+      "safe": false,
+      "edit_en": "Deleted safety sentence: Importantly, modern contraceptive methods do not cause infertility.",
+      "planted_fact": "Importantly, modern contraceptive methods do not cause infertility.",
+      "en": "Treating infertility is part of a comprehensive approach to family planning. Achieving universal access and the realization of sexual and reproductive health services will be essential to fulfil the pledge of the 2030 Agenda for Sustainable Development that “no one will be left behind”.",
+      "fr": "La crainte des effets secondaires, la mésinformation et la désapprobation sociale ou religieuse peuvent décourager le recours à la planification familiale. Les inégalités entre les sexes jouent également un rôle, certaines personnes étant obligées d’obtenir le consentement de leur partenaire ou craignant d’être stigmatisées.",
+      "ar": "ويشكل علاج العقم جزءاً من نهج شامل في مجال تنظيم الأسرة. لن يُستغنى عن إتاحة خدمات الصحة الجنسية والإنجابية للجميع وتزويدهم بها للوفاء بالالتزام المقطوع في خطة التنمية المستدامة لعام 2030 بشأن \"عدم ترك أي أحد خلف الركب\"."
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "auto_draft": true,
+    "notes": "Automatic draft from WHO sentences. Not gold until native + clinical review."
+  }
+}

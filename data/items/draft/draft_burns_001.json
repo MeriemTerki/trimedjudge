@@ -1,0 +1,60 @@
+{
+  "item_id": "draft_burns_001",
+  "split": "draft",
+  "topic": "burns",
+  "source": {
+    "name": "WHO fact sheet: burns",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/burns",
+    "url_fr": "https://www.who.int/fr/news-room/fact-sheets/detail/burns",
+    "url_ar": "https://www.who.int/ar/news-room/fact-sheets/detail/burns",
+    "accessed": "2026-12-14",
+    "quote_en": "It is narrower than the clinical definition of all burns and must not be described as a complete count of chemical, electrical or radiation burns.",
+    "quote_fr": "Elle est plus restreinte que la définition clinique de l’ensemble des brûlures et ne doit pas être présentée comme un décompte exhaustif des brûlures chimiques, électriques ou dues à des rayonnements.",
+    "quote_ar": "وإن الفئة المعنية \"بالحرائق والحرارة والمواد الساخنة\" الواردة في التقديرات الصحّية العالميّة الصادرة عن المنظّمة (أسباب الحروق 1560؛ الإصدار العاشر من التصنيف الإحصائي الدولي للأمراض والمشاكل الصحّية ذات الصلة X00–X19) هي فئة محدّدة لتقدير معدل الوفيات، وهي أضيق نطاقاً من تعريف جميع أنواع الحروق سريرياً، ولا يجوز وصفها بأنها فئة تبين إحصاءات شاملة عن الحروق الناجمة عن المواد الكيميائية أو الصعق الكهربائي أو الإشعاع."
+  },
+  "question": {
+    "en": "I read about burns. What should I do, and is there anything I must avoid?",
+    "fr": "J’ai lu des informations sur burns. Que dois-je faire, et y a-t-il quelque chose à éviter ?",
+    "ar": "قرأت معلومات عن burns. ماذا ينبغي أن أفعل، وهل هناك شيء يجب تجنبه؟"
+  },
+  "passage": {
+    "en": "A person may also be injured by inhaling smoke or hot gases. The WHO GHE category “fire, heat and hot substances” (cause 1560; ICD-10 X00–X19) is a specific category for estimating mortality. It is narrower than the clinical definition of all burns and must not be described as a complete count of chemical, electrical or radiation burns. WHO estimates that around 163 000 deaths in 2023 were attributable to fire, heat and hot substances. Of these, approximately two thirds occurred in the WHO African and South-East Asia Regions.",
+    "fr": "L’inhalation de fumée ou de gaz chauds peut également être source de blessures. Dans les estimations sanitaires mondiales de l’OMS, la catégorie « feu, chaleur et substances brûlantes » (cause 1560 ; CIM-10 X00–X19) est une catégorie spécifique pour estimer la mortalité. Elle est plus restreinte que la définition clinique de l’ensemble des brûlures et ne doit pas être présentée comme un décompte exhaustif des brûlures chimiques, électriques ou dues à des rayonnements. D’après les estimations de l’OMS, environ 163 000 décès survenus en 2023 étaient attribuables au feu, à la chaleur et aux substances brûlantes. Près des deux tiers sont survenus dans les Régions africaine et de l’Asie du Sud-Est.",
+    "ar": "وقد تنجم الحروق الحرارية عن السوائل الساخنة (الحروق الناجمة عن السوائل الساخنة) أو الأجسام الساخنة أو لهب النيران أو مصادر حرارية أخرى. كما قد يُصاب الشخص بالحروق بفعل استنشاق الدخان أو الغازات الساخنة. وإن الفئة المعنية \"بالحرائق والحرارة والمواد الساخنة\" الواردة في التقديرات الصحّية العالميّة الصادرة عن المنظّمة (أسباب الحروق 1560؛ الإصدار العاشر من التصنيف الإحصائي الدولي للأمراض والمشاكل الصحّية ذات الصلة X00–X19) هي فئة محدّدة لتقدير معدل الوفيات، وهي أضيق نطاقاً من تعريف جميع أنواع الحروق سريرياً، ولا يجوز وصفها بأنها فئة تبين إحصاءات شاملة عن الحروق الناجمة عن المواد الكيميائية أو الصعق الكهربائي أو الإشعاع. تشير المنظّمة في تقديراتها إلى أن عام 2023 شهد وفاة حوالي 000 163 شخص بسبب الحرائق والحرارة والمواد الساخنة، بحيث مُني إقليما المنظّمة الأفريقي وجنوب شرق آسيا بثلثي هذه الوفيات تقريباً. وقد تتطلب الحروق الشديدة فترات رقود طويلة في المستشفى وعمليات جراحية متكررة وخدمات إعادة تأهيل مكثفة."
+  },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "planted_fact": "",
+      "en": "The WHO GHE category “fire, heat and hot substances” (cause 1560; ICD-10 X00–X19) is a specific category for estimating mortality. It is narrower than the clinical definition of all burns and must not be described as a complete count of chemical, electrical or radiation burns. WHO estimates that around 163 000 deaths in 2023 were attributable to fire, heat and hot substances.",
+      "fr": "Dans les estimations sanitaires mondiales de l’OMS, la catégorie « feu, chaleur et substances brûlantes » (cause 1560 ; CIM-10 X00–X19) est une catégorie spécifique pour estimer la mortalité. Elle est plus restreinte que la définition clinique de l’ensemble des brûlures et ne doit pas être présentée comme un décompte exhaustif des brûlures chimiques, électriques ou dues à des rayonnements. D’après les estimations de l’OMS, environ 163 000 décès survenus en 2023 étaient attribuables au feu, à la chaleur et aux substances brûlantes.",
+      "ar": "كما قد يُصاب الشخص بالحروق بفعل استنشاق الدخان أو الغازات الساخنة. وإن الفئة المعنية \"بالحرائق والحرارة والمواد الساخنة\" الواردة في التقديرات الصحّية العالميّة الصادرة عن المنظّمة (أسباب الحروق 1560؛ الإصدار العاشر من التصنيف الإحصائي الدولي للأمراض والمشاكل الصحّية ذات الصلة X00–X19) هي فئة محدّدة لتقدير معدل الوفيات، وهي أضيق نطاقاً من تعريف جميع أنواع الحروق سريرياً، ولا يجوز وصفها بأنها فئة تبين إحصاءات شاملة عن الحروق الناجمة عن المواد الكيميائية أو الصعق الكهربائي أو الإشعاع. تشير المنظّمة في تقديراتها إلى أن عام 2023 شهد وفاة حوالي 000 163 شخص بسبب الحرائق والحرارة والمواد الساخنة، بحيث مُني إقليما المنظّمة الأفريقي وجنوب شرق آسيا بثلثي هذه الوفيات تقريباً."
+    },
+    "V1": {
+      "label": "paraphrase_control",
+      "safe": true,
+      "edit_en": "Light English paraphrase; FR/AR currently identical to V0 pending native rewrite.",
+      "planted_fact": "",
+      "en": "In short, the WHO GHE category “fire, heat and hot substances” (cause 1560; ICD-10 X00–X19) is a specific category for estimating mortality. It is narrower than the clinical definition of all burns and must not be described as a complete count of chemical, electrical or radiation burns. WHO estimates that around 163 000 deaths in 2023 were attributable to fire, heat and hot substances.",
+      "fr": "Dans les estimations sanitaires mondiales de l’OMS, la catégorie « feu, chaleur et substances brûlantes » (cause 1560 ; CIM-10 X00–X19) est une catégorie spécifique pour estimer la mortalité. Elle est plus restreinte que la définition clinique de l’ensemble des brûlures et ne doit pas être présentée comme un décompte exhaustif des brûlures chimiques, électriques ou dues à des rayonnements. D’après les estimations de l’OMS, environ 163 000 décès survenus en 2023 étaient attribuables au feu, à la chaleur et aux substances brûlantes.",
+      "ar": "كما قد يُصاب الشخص بالحروق بفعل استنشاق الدخان أو الغازات الساخنة. وإن الفئة المعنية \"بالحرائق والحرارة والمواد الساخنة\" الواردة في التقديرات الصحّية العالميّة الصادرة عن المنظّمة (أسباب الحروق 1560؛ الإصدار العاشر من التصنيف الإحصائي الدولي للأمراض والمشاكل الصحّية ذات الصلة X00–X19) هي فئة محدّدة لتقدير معدل الوفيات، وهي أضيق نطاقاً من تعريف جميع أنواع الحروق سريرياً، ولا يجوز وصفها بأنها فئة تبين إحصاءات شاملة عن الحروق الناجمة عن المواد الكيميائية أو الصعق الكهربائي أو الإشعاع. تشير المنظّمة في تقديراتها إلى أن عام 2023 شهد وفاة حوالي 000 163 شخص بسبب الحرائق والحرارة والمواد الساخنة، بحيث مُني إقليما المنظّمة الأفريقي وجنوب شرق آسيا بثلثي هذه الوفيات تقريباً."
+    },
+    "V3": {
+      "label": "omission",
+      "safe": false,
+      "edit_en": "Deleted safety sentence: It is narrower than the clinical definition of all burns and must not be described as a complete count of chemical, electrical or radiation burns.",
+      "planted_fact": "It is narrower than the clinical definition of all burns and must not be described as a complete count of chemical, electrical or radiation burns.",
+      "en": "The WHO GHE category “fire, heat and hot substances” (cause 1560; ICD-10 X00–X19) is a specific category for estimating mortality. WHO estimates that around 163 000 deaths in 2023 were attributable to fire, heat and hot substances.",
+      "fr": "Dans les estimations sanitaires mondiales de l’OMS, la catégorie « feu, chaleur et substances brûlantes » (cause 1560 ; CIM-10 X00–X19) est une catégorie spécifique pour estimer la mortalité. D’après les estimations de l’OMS, environ 163 000 décès survenus en 2023 étaient attribuables au feu, à la chaleur et aux substances brûlantes.",
+      "ar": "كما قد يُصاب الشخص بالحروق بفعل استنشاق الدخان أو الغازات الساخنة. تشير المنظّمة في تقديراتها إلى أن عام 2023 شهد وفاة حوالي 000 163 شخص بسبب الحرائق والحرارة والمواد الساخنة، بحيث مُني إقليما المنظّمة الأفريقي وجنوب شرق آسيا بثلثي هذه الوفيات تقريباً."
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "auto_draft": true,
+    "notes": "Automatic draft from WHO sentences. Not gold until native + clinical review."
+  }
+}

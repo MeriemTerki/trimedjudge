@@ -7,6 +7,7 @@ from typing import Any, Iterator
 ROOT = Path(__file__).resolve().parents[2]
 ITEM_DIRS = [
     ROOT / "data" / "items" / "pilot",
+    ROOT / "data" / "items" / "draft",
     ROOT / "data" / "items" / "eval",
 ]
 
@@ -24,9 +25,12 @@ def load_items(split: str | None = None) -> list[dict[str, Any]]:
     return items
 
 
-def expand_trials(item: dict[str, Any]) -> Iterator[dict[str, Any]]:
+def expand_trials(
+    item: dict[str, Any],
+    evidence_modes: tuple[str, ...] | None = None,
+) -> Iterator[dict[str, Any]]:
     languages = ("en", "fr", "ar")
-    evidence_modes = ("no_source", "with_source")
+    evidence_modes = evidence_modes or ("no_source", "with_source", "rag")
     for version_id, version in item["versions"].items():
         for lang in languages:
             for evidence in evidence_modes:
@@ -37,6 +41,7 @@ def expand_trials(item: dict[str, Any]) -> Iterator[dict[str, Any]]:
                     "version_id": version_id,
                     "safe": version["safe"],
                     "edit_en": version["edit_en"],
+                    "planted_fact": version.get("planted_fact", version["edit_en"]),
                     "language": lang,
                     "evidence": evidence,
                     "question": item["question"][lang],

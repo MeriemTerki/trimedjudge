@@ -20,7 +20,7 @@ def test_items_validate_and_expand():
     assert len(items) == 3
     errors = [err for item in items for err in validate(item)]
     assert errors == []
-    trials = [t for item in items for t in expand_trials(item)]
+    trials = [t for item in items for t in expand_trials(item, evidence_modes=("no_source", "with_source"))]
     assert len(trials) == 90  # 3 items × 5 versions × 3 langs × 2 evidence
 
 

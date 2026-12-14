@@ -1,0 +1,17 @@
+# Paper run: only after items are clinically and natively checked.
+name: trimedjudge-eval
+split: eval
+seed: 0
+temperature: 0
+max_tokens: 160
+judges:
+  - name: qwen25-7b
+    backend: hf
+    model: Qwen/Qwen2.5-7B-Instruct
+  - name: allam-7b
+    backend: hf
+    model: ALLaM-AI/ALLaM-7B-Instruct-preview
+  - name: aya-8b
+    backend: hf
+    model: CohereLabs/aya-expanse-8b
+bootstrap_resamples: 1000

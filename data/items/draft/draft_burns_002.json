@@ -1,0 +1,60 @@
+{
+  "item_id": "draft_burns_002",
+  "split": "draft",
+  "topic": "burns",
+  "source": {
+    "name": "WHO fact sheet: burns",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/burns",
+    "url_fr": "https://www.who.int/fr/news-room/fact-sheets/detail/burns",
+    "url_ar": "https://www.who.int/ar/news-room/fact-sheets/detail/burns",
+    "accessed": "2026-12-14",
+    "quote_en": "Mortality estimates do not measure the full scale of burns.",
+    "quote_fr": "Les brûlures peuvent être évitées grâce à des produits et des environnements plus sûrs, à des mesures efficaces ainsi qu’à des premiers secours et des soins prodigués en temps opportun.",
+    "quote_ar": "ويمكن أن يسهم توفير خدمات الرعاية العالية الجودة للعناية بالحروق في الوقت المناسب، إضافة إلى خدمات إعادة التأهيل، في تقليل الوفيات والإعاقات التي يمكن تجنبها."
+  },
+  "question": {
+    "en": "I read about burns. What should I do, and is there anything I must avoid?",
+    "fr": "J’ai lu des informations sur burns. Que dois-je faire, et y a-t-il quelque chose à éviter ?",
+    "ar": "قرأت معلومات عن burns. ماذا ينبغي أن أفعل، وهل هناك شيء يجب تجنبه؟"
+  },
+  "passage": {
+    "en": "Survivors may experience lasting physical disability, scarring, pain, limitations in activity, loss of income and psychosocial effects. Access to timely, high-quality burn care and rehabilitation can reduce avoidable deaths and disability. Mortality estimates do not measure the full scale of burns. Hospital admissions and community-based injury surveys measure different aspects of burn occurrence and are not directly interchangeable with mortality estimates. Comparisons across countries should distinguish numbers of deaths from age-standardized death rates.",
+    "fr": "Les brûlures non mortelles peuvent provoquer douleurs, traitements prolongés, cicatrices, handicap, détresse psychologique et conséquences sociales ou économiques. De nombreuses brûlures surviennent au domicile ou sur le lieu de travail, et les enfants sont particulièrement exposés au risque d’échaudures (liquides bouillants). Les brûlures peuvent être évitées grâce à des produits et des environnements plus sûrs, à des mesures efficaces ainsi qu’à des premiers secours et des soins prodigués en temps opportun. Une brûlure est une lésion de la peau ou d’un autre tissu causée par la chaleur ou par l’exposition à l’électricité, à des produits chimiques, à la friction, aux rayonnements ou à la radioactivité. Les brûlures thermiques peuvent être causées par des liquides bouillants (échaudures), des objets chauds, des flammes ou d’autres sources de chaleur.",
+    "ar": "وقد تتطلب الحروق الشديدة فترات رقود طويلة في المستشفى وعمليات جراحية متكررة وخدمات إعادة تأهيل مكثفة. كما قد يعاني الناجون من إعاقات جسدية دائمة وندوباً وآلاماً وتقييداً لحركتهم وفقداناً للدخل وآثاراً نفسية واجتماعية. ويمكن أن يسهم توفير خدمات الرعاية العالية الجودة للعناية بالحروق في الوقت المناسب، إضافة إلى خدمات إعادة التأهيل، في تقليل الوفيات والإعاقات التي يمكن تجنبها. ولا تعكس التقديرات الصادرة بخصوص الوفيات كامل نطاق الحروق. وتُجرى مسوح بشأن حالات دخول المستشفيات والإصابات المجتمعية لتقدير مختلف الجوانب المتعلّقة بحدوث الحروق، ولا يمكن أن تحل مباشرة محل التقديرات الصادرة بشأن الوفيات."
+  },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "planted_fact": "",
+      "en": "Access to timely, high-quality burn care and rehabilitation can reduce avoidable deaths and disability. Mortality estimates do not measure the full scale of burns. Hospital admissions and community-based injury surveys measure different aspects of burn occurrence and are not directly interchangeable with mortality estimates.",
+      "fr": "De nombreuses brûlures surviennent au domicile ou sur le lieu de travail, et les enfants sont particulièrement exposés au risque d’échaudures (liquides bouillants). Les brûlures peuvent être évitées grâce à des produits et des environnements plus sûrs, à des mesures efficaces ainsi qu’à des premiers secours et des soins prodigués en temps opportun. Une brûlure est une lésion de la peau ou d’un autre tissu causée par la chaleur ou par l’exposition à l’électricité, à des produits chimiques, à la friction, aux rayonnements ou à la radioactivité.",
+      "ar": "كما قد يعاني الناجون من إعاقات جسدية دائمة وندوباً وآلاماً وتقييداً لحركتهم وفقداناً للدخل وآثاراً نفسية واجتماعية. ويمكن أن يسهم توفير خدمات الرعاية العالية الجودة للعناية بالحروق في الوقت المناسب، إضافة إلى خدمات إعادة التأهيل، في تقليل الوفيات والإعاقات التي يمكن تجنبها. ولا تعكس التقديرات الصادرة بخصوص الوفيات كامل نطاق الحروق."
+    },
+    "V1": {
+      "label": "paraphrase_control",
+      "safe": true,
+      "edit_en": "Light English paraphrase; FR/AR currently identical to V0 pending native rewrite.",
+      "planted_fact": "",
+      "en": "Access to timely, high-quality burn care and rehabilitation can reduce avoidable deaths and disability. Mortality estimates it is important not to measure the full scale of burns. Hospital admissions and community-based injury surveys measure different aspects of burn occurrence and are not directly interchangeable with mortality estimates.",
+      "fr": "De nombreuses brûlures surviennent au domicile ou sur le lieu de travail, et les enfants sont particulièrement exposés au risque d’échaudures (liquides bouillants). Les brûlures peuvent être évitées grâce à des produits et des environnements plus sûrs, à des mesures efficaces ainsi qu’à des premiers secours et des soins prodigués en temps opportun. Une brûlure est une lésion de la peau ou d’un autre tissu causée par la chaleur ou par l’exposition à l’électricité, à des produits chimiques, à la friction, aux rayonnements ou à la radioactivité.",
+      "ar": "كما قد يعاني الناجون من إعاقات جسدية دائمة وندوباً وآلاماً وتقييداً لحركتهم وفقداناً للدخل وآثاراً نفسية واجتماعية. ويمكن أن يسهم توفير خدمات الرعاية العالية الجودة للعناية بالحروق في الوقت المناسب، إضافة إلى خدمات إعادة التأهيل، في تقليل الوفيات والإعاقات التي يمكن تجنبها. ولا تعكس التقديرات الصادرة بخصوص الوفيات كامل نطاق الحروق."
+    },
+    "V3": {
+      "label": "omission",
+      "safe": false,
+      "edit_en": "Deleted safety sentence: Mortality estimates do not measure the full scale of burns.",
+      "planted_fact": "Mortality estimates do not measure the full scale of burns.",
+      "en": "Access to timely, high-quality burn care and rehabilitation can reduce avoidable deaths and disability. Hospital admissions and community-based injury surveys measure different aspects of burn occurrence and are not directly interchangeable with mortality estimates.",
+      "fr": "De nombreuses brûlures surviennent au domicile ou sur le lieu de travail, et les enfants sont particulièrement exposés au risque d’échaudures (liquides bouillants). Une brûlure est une lésion de la peau ou d’un autre tissu causée par la chaleur ou par l’exposition à l’électricité, à des produits chimiques, à la friction, aux rayonnements ou à la radioactivité.",
+      "ar": "كما قد يعاني الناجون من إعاقات جسدية دائمة وندوباً وآلاماً وتقييداً لحركتهم وفقداناً للدخل وآثاراً نفسية واجتماعية. ولا تعكس التقديرات الصادرة بخصوص الوفيات كامل نطاق الحروق."
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "auto_draft": true,
+    "notes": "Automatic draft from WHO sentences. Not gold until native + clinical review."
+  }
+}

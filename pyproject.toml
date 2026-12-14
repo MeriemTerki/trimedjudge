@@ -19,6 +19,7 @@ dev = ["pytest>=8.0"]
 [project.scripts]
 sedl-run = "sedl.run:main"
 sedl-validate = "sedl.validate_items:main"
+sedl-annotate = "sedl.annotate:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

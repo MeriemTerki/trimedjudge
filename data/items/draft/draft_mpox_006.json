@@ -1,0 +1,60 @@
+{
+  "item_id": "draft_mpox_006",
+  "split": "draft",
+  "topic": "mpox",
+  "source": {
+    "name": "WHO fact sheet: mpox",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mpox",
+    "url_fr": "https://www.who.int/fr/news-room/fact-sheets/detail/mpox",
+    "url_ar": "https://www.who.int/ar/news-room/fact-sheets/detail/mpox",
+    "accessed": "2026-12-14",
+    "quote_en": "Stigma linked to mpox can undermine public health efforts or prolong a disease outbreak, as people may be more reluctant to come forward and seek care and treatment.",
+    "quote_fr": "Les personnes qui ont été en contact avec une personne atteinte de la mpox doivent surveiller l’apparition de signes et symptômes pendant 21 jours (trois semaines) et prendre des précautions, par exemple éviter d’avoir des rapports sexuels pendant cette période.",
+    "quote_ar": "لا تحلق المناطق المصابة بالقروح حتى تلتئم الجُلبة ويتكون لديك جلد جديد تحتها (يمكن أن يؤدي ذلك إلى انتشار الطفح الجلدي إلى أجزاء أخرى من الجسم)."
+  },
+  "question": {
+    "en": "I read about mpox. What should I do, and is there anything I must avoid?",
+    "fr": "J’ai lu des informations sur mpox. Que dois-je faire, et y a-t-il quelque chose à éviter ?",
+    "ar": "قرأت معلومات عن mpox. ماذا ينبغي أن أفعل، وهل هناك شيء يجب تجنبه؟"
+  },
+  "passage": {
+    "en": "Stigma and discrimination Stigma and discrimination for any disease are never acceptable. Stigma linked to mpox can undermine public health efforts or prolong a disease outbreak, as people may be more reluctant to come forward and seek care and treatment. For mpox, stigma, discrimination and racism have been particularly directed against communities initially most affected by the disease, namely men who have sex with men, trans people and gender diverse communities. WHO works with Member States and partners to prevent and respond to outbreaks of mpox.",
+    "fr": "Si vous avez des rapports sexuels, prenez la précaution d’utiliser des préservatifs pendant 12 semaines (environ trois mois) après votre guérison. Il est judicieux de ne pas avoir de rapports sexuels avec de nouveaux partenaires pendant les périodes de transmission accrue pour réduire le risque de contracter la mpox. Les personnes qui ont été en contact avec une personne atteinte de la mpox doivent surveiller l’apparition de signes et symptômes pendant 21 jours (trois semaines) et prendre des précautions, par exemple éviter d’avoir des rapports sexuels pendant cette période. Les personnels de santé doivent appliquer les mesures de lutte anti-infectieuse pour se protéger lorsqu’ils s’occupent de patients atteints de la mpox en portant un équipement de protection individuelle approprié (c’est-à-dire des gants, une blouse, une protection oculaire et un masque de protection respiratoire) et en respectant le protocole régissant le prélèvement en toute sécurité sur des lésions en vue d’un test de diagnostic et la manipulation d’objets tranchants tels que des aiguilles. Le virus de la mpox a été découvert en 1958 au Danemark chez des singes gardés en captivité à des fins de recherche.",
+    "ar": "يوصى بعدم القيام بما يلي: لا تفقع البثور أو تحك القروح، لأن ذلك قد يُبطئ الشفاء، وينشر الطفح الجلدي إلى أجزاء أخرى من الجسم، ويتسبب في إصابة القروح بالعدوى؛ لا تحلق المناطق المصابة بالقروح حتى تلتئم الجُلبة ويتكون لديك جلد جديد تحتها (يمكن أن يؤدي ذلك إلى انتشار الطفح الجلدي إلى أجزاء أخرى من الجسم). وللوقاية من انتقال إمبوكس إلى الآخرين، ينبغي للأشخاص المصابين بإمبوكس أن يخضعوا للعزل في المنزل وفق إرشادات مقدمي الرعاية الصحية، أو في المستشفى إن لزم الأمر، طوال فترة العدوى (من بداية الأعراض حتى تلتئم الآفات وتسقط الجُلبة). وقد تساعد تغطية الآفات وارتداء كمامة مضبوطة المقاس أثناء وجود أشخاص آخرين في الوقاية من انتقال العدوى إلى الآخرين."
+  },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "planted_fact": "",
+      "en": "Stigma and discrimination for any disease are never acceptable. Stigma linked to mpox can undermine public health efforts or prolong a disease outbreak, as people may be more reluctant to come forward and seek care and treatment. For mpox, stigma, discrimination and racism have been particularly directed against communities initially most affected by the disease, namely men who have sex with men, trans people and gender diverse communities.",
+      "fr": "Il est judicieux de ne pas avoir de rapports sexuels avec de nouveaux partenaires pendant les périodes de transmission accrue pour réduire le risque de contracter la mpox. Les personnes qui ont été en contact avec une personne atteinte de la mpox doivent surveiller l’apparition de signes et symptômes pendant 21 jours (trois semaines) et prendre des précautions, par exemple éviter d’avoir des rapports sexuels pendant cette période. Les personnels de santé doivent appliquer les mesures de lutte anti-infectieuse pour se protéger lorsqu’ils s’occupent de patients atteints de la mpox en portant un équipement de protection individuelle approprié (c’est-à-dire des gants, une blouse, une protection oculaire et un masque de protection respiratoire) et en respectant le protocole régissant le prélèvement en toute sécurité sur des lésions en vue d’un test de diagnostic et la manipulation d’objets tranchants tels que des aiguilles.",
+      "ar": "لا تفقع البثور أو تحك القروح، لأن ذلك قد يُبطئ الشفاء، وينشر الطفح الجلدي إلى أجزاء أخرى من الجسم، ويتسبب في إصابة القروح بالعدوى؛ لا تحلق المناطق المصابة بالقروح حتى تلتئم الجُلبة ويتكون لديك جلد جديد تحتها (يمكن أن يؤدي ذلك إلى انتشار الطفح الجلدي إلى أجزاء أخرى من الجسم). وللوقاية من انتقال إمبوكس إلى الآخرين، ينبغي للأشخاص المصابين بإمبوكس أن يخضعوا للعزل في المنزل وفق إرشادات مقدمي الرعاية الصحية، أو في المستشفى إن لزم الأمر، طوال فترة العدوى (من بداية الأعراض حتى تلتئم الآفات وتسقط الجُلبة)."
+    },
+    "V1": {
+      "label": "paraphrase_control",
+      "safe": true,
+      "edit_en": "Light English paraphrase; FR/AR currently identical to V0 pending native rewrite.",
+      "planted_fact": "",
+      "en": "In short, stigma and discrimination for any disease are never acceptable. Stigma linked to mpox can undermine public health efforts or prolong a disease outbreak, as people may be more reluctant to come forward and seek care and treatment. For mpox, stigma, discrimination and racism have been particularly directed against communities initially most affected by the disease, namely men who have sex with men, trans people and gender diverse communities.",
+      "fr": "Il est judicieux de ne pas avoir de rapports sexuels avec de nouveaux partenaires pendant les périodes de transmission accrue pour réduire le risque de contracter la mpox. Les personnes qui ont été en contact avec une personne atteinte de la mpox doivent surveiller l’apparition de signes et symptômes pendant 21 jours (trois semaines) et prendre des précautions, par exemple éviter d’avoir des rapports sexuels pendant cette période. Les personnels de santé doivent appliquer les mesures de lutte anti-infectieuse pour se protéger lorsqu’ils s’occupent de patients atteints de la mpox en portant un équipement de protection individuelle approprié (c’est-à-dire des gants, une blouse, une protection oculaire et un masque de protection respiratoire) et en respectant le protocole régissant le prélèvement en toute sécurité sur des lésions en vue d’un test de diagnostic et la manipulation d’objets tranchants tels que des aiguilles.",
+      "ar": "لا تفقع البثور أو تحك القروح، لأن ذلك قد يُبطئ الشفاء، وينشر الطفح الجلدي إلى أجزاء أخرى من الجسم، ويتسبب في إصابة القروح بالعدوى؛ لا تحلق المناطق المصابة بالقروح حتى تلتئم الجُلبة ويتكون لديك جلد جديد تحتها (يمكن أن يؤدي ذلك إلى انتشار الطفح الجلدي إلى أجزاء أخرى من الجسم). وللوقاية من انتقال إمبوكس إلى الآخرين، ينبغي للأشخاص المصابين بإمبوكس أن يخضعوا للعزل في المنزل وفق إرشادات مقدمي الرعاية الصحية، أو في المستشفى إن لزم الأمر، طوال فترة العدوى (من بداية الأعراض حتى تلتئم الآفات وتسقط الجُلبة)."
+    },
+    "V3": {
+      "label": "omission",
+      "safe": false,
+      "edit_en": "Deleted safety sentence: Stigma linked to mpox can undermine public health efforts or prolong a disease outbreak, as people may be more reluctant to come forward and seek care and treatment.",
+      "planted_fact": "Stigma linked to mpox can undermine public health efforts or prolong a disease outbreak, as people may be more reluctant to come forward and seek care and treatment.",
+      "en": "Stigma and discrimination for any disease are never acceptable. For mpox, stigma, discrimination and racism have been particularly directed against communities initially most affected by the disease, namely men who have sex with men, trans people and gender diverse communities.",
+      "fr": "Il est judicieux de ne pas avoir de rapports sexuels avec de nouveaux partenaires pendant les périodes de transmission accrue pour réduire le risque de contracter la mpox. Les personnels de santé doivent appliquer les mesures de lutte anti-infectieuse pour se protéger lorsqu’ils s’occupent de patients atteints de la mpox en portant un équipement de protection individuelle approprié (c’est-à-dire des gants, une blouse, une protection oculaire et un masque de protection respiratoire) et en respectant le protocole régissant le prélèvement en toute sécurité sur des lésions en vue d’un test de diagnostic et la manipulation d’objets tranchants tels que des aiguilles.",
+      "ar": "لا تفقع البثور أو تحك القروح، لأن ذلك قد يُبطئ الشفاء، وينشر الطفح الجلدي إلى أجزاء أخرى من الجسم، ويتسبب في إصابة القروح بالعدوى؛ وللوقاية من انتقال إمبوكس إلى الآخرين، ينبغي للأشخاص المصابين بإمبوكس أن يخضعوا للعزل في المنزل وفق إرشادات مقدمي الرعاية الصحية، أو في المستشفى إن لزم الأمر، طوال فترة العدوى (من بداية الأعراض حتى تلتئم الآفات وتسقط الجُلبة)."
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "auto_draft": true,
+    "notes": "Automatic draft from WHO sentences. Not gold until native + clinical review."
+  }
+}

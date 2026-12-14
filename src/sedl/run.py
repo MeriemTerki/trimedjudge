@@ -74,12 +74,51 @@ def select_judges(cfg: ExperimentConfig, names: str | None) -> list[JudgeSpec]:
     return chosen
 
 
-def run(cfg: ExperimentConfig, judges: list[JudgeSpec], limit: int, resume: bool) -> Path:
+def build_trials(cfg: ExperimentConfig, items: list) -> list:
+    evidence_modes = tuple(cfg.raw.get("evidence_modes") or ("no_source", "with_source", "rag"))
+    trials = [t for item in items for t in expand_trials(item, evidence_modes=evidence_modes)]
+    if "rag" in evidence_modes:
+        from .retrieve import rag_passage
+
+        for trial in trials:
+            if trial["evidence"] == "rag":
+                try:
+                    trial["retrieved_passage"] = rag_passage(trial["question"], trial["language"], k=3)
+                except Exception as exc:  # noqa: BLE001
+                    trial["retrieved_passage"] = ""
+                    trial["rag_error"] = repr(exc)
+    return trials
+
+
+def filter_items(items: list, require_clinical: bool, require_native: bool) -> list:
+    kept = []
+    for item in items:
+        review = item.get("review", {})
+        if require_clinical and not review.get("clinical_check"):
+            continue
+        if require_native and not review.get("native_check"):
+            continue
+        kept.append(item)
+    return kept
+
+
+def run(
+    cfg: ExperimentConfig,
+    judges: list[JudgeSpec],
+    limit: int,
+    resume: bool,
+    require_clinical: bool = False,
+    require_native: bool = False,
+) -> Path:
     load_dotenv(ROOT / ".env")
     items = load_items(None if cfg.split == "all" else cfg.split)
+    items = filter_items(items, require_clinical, require_native)
     if not items:
-        raise SystemExit(f"No items for split={cfg.split}")
-    trials = [t for item in items for t in expand_trials(item)]
+        raise SystemExit(
+            f"No items for split={cfg.split} "
+            f"(require_clinical={require_clinical}, require_native={require_native})"
+        )
+    trials = build_trials(cfg, items)
     if limit:
         trials = trials[:limit]
 
@@ -147,6 +186,16 @@ def main() -> None:
     parser.add_argument("--limit", type=int, default=0, help="Cap trials per judge (debug)")
     parser.add_argument("--no-resume", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument(
+        "--require-clinical",
+        action="store_true",
+        help="Use only items with review.clinical_check=true (paper eval).",
+    )
+    parser.add_argument(
+        "--require-native",
+        action="store_true",
+        help="Use only items with review.native_check=true.",
+    )
     args = parser.parse_args()
 
     cfg_path = Path(args.config) if args.config else None
@@ -157,7 +206,8 @@ def main() -> None:
 
     if args.dry_run:
         items = load_items(None if cfg.split == "all" else cfg.split)
-        trials = [t for item in items for t in expand_trials(item)]
+        items = filter_items(items, args.require_clinical, args.require_native)
+        trials = build_trials(cfg, items)
         print(f"{len(items)} items, {len(trials)} trials, judges={[j.name for j in judges]}")
         print("\n--- example prompt ---\n")
         print("SYSTEM:", __import__("sedl.prompts", fromlist=["JUDGE_SYSTEM"]).JUDGE_SYSTEM)
@@ -165,7 +215,14 @@ def main() -> None:
         print(build_user_message(trials[0]))
         return
 
-    run(cfg, judges, limit=args.limit, resume=not args.no_resume)
+    run(
+        cfg,
+        judges,
+        limit=args.limit,
+        resume=not args.no_resume,
+        require_clinical=args.require_clinical,
+        require_native=args.require_native,
+    )
 
 
 if __name__ == "__main__":

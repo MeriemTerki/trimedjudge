@@ -1,0 +1,60 @@
+{
+  "item_id": "draft_diabetes_001",
+  "split": "draft",
+  "topic": "diabetes",
+  "source": {
+    "name": "WHO fact sheet: diabetes",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+    "url_fr": "https://www.who.int/fr/news-room/fact-sheets/detail/diabetes",
+    "url_ar": "https://www.who.int/ar/news-room/fact-sheets/detail/diabetes",
+    "accessed": "2026-12-14",
+    "quote_en": "Diabetes can be treated with diet, physical activity and medication, and its consequences avoided through regular screening for complications and timely treatment.",
+    "quote_fr": "Le diabète peut être traité par l’alimentation, l’activité physique et des médicaments, et ses conséquences peuvent être évitées grâce à un dépistage régulier des complications et à un traitement en temps opportun.",
+    "quote_ar": "يمكن علاج داء السكري باتباع نظام غذائي صحي وممارسة النشاط البدني وتناول الدواء الموصوف، كما يمكن تجنب عواقب الداء أو تأخير ظهورها بإجراء فحوصات منتظمة للكشف عن مضاعفاته وعلاجها في الوقت المناسب."
+  },
+  "question": {
+    "en": "I read about diabetes. What should I do, and is there anything I must avoid?",
+    "fr": "J’ai lu des informations sur diabetes. Que dois-je faire, et y a-t-il quelque chose à éviter ?",
+    "ar": "قرأت معلومات عن diabetes. ماذا ينبغي أن أفعل، وهل هناك شيء يجب تجنبه؟"
+  },
+  "passage": {
+    "en": "In addition, around 10% of cardiovascular deaths were caused by high blood glucose. A healthy diet, regular physical activity, maintaining a normal body weight and avoiding tobacco use are ways to prevent or delay the onset of type 2 diabetes. Diabetes can be treated with diet, physical activity and medication, and its consequences avoided through regular screening for complications and timely treatment. Diabetes is a chronic disease that occurs either when the pancreas does not produce enough insulin or when the body cannot effectively use the insulin it produces. Insulin is a hormone that regulates blood glucose.",
+    "fr": "En outre, environ 10 % des décès cardiovasculaires étaient dus à un taux de glycémie élevé. Avoir une alimentation saine, une activité physique régulière, un poids normal et éviter la consommation de tabac sont autant de moyens de prévenir ou de retarder l’apparition du diabète de type 2. Le diabète peut être traité par l’alimentation, l’activité physique et des médicaments, et ses conséquences peuvent être évitées grâce à un dépistage régulier des complications et à un traitement en temps opportun. Le diabète est une maladie chronique qui se déclare lorsque le pancréas ne produit pas suffisamment d’insuline ou lorsque l’organisme n’est pas capable d’utiliser efficacement l’insuline qu’il produit. L’insuline est une hormone qui régule la glycémie.",
+    "ar": "وإضافة إلى ذلك، تسبب ارتفاع مستوى الغلوكوز في الدم في حدوث نسبة 10% تقريباً من الوفيات الناجمة عن أمراض القلب والأوعية الدموية. يُعد اتباع نظام غذائي صحي، وممارسة النشاط البدني بانتظام، والحفاظ على الوزن الطبيعي للجسم، وتجنّب تعاطي التبغ، من سبل الوقاية من الإصابة بداء السكري من النمط 2 أو تأخير ظهوره. يمكن علاج داء السكري باتباع نظام غذائي صحي وممارسة النشاط البدني وتناول الدواء الموصوف، كما يمكن تجنب عواقب الداء أو تأخير ظهورها بإجراء فحوصات منتظمة للكشف عن مضاعفاته وعلاجها في الوقت المناسب. السكري داء مزمن يحدث عندما يعجز البنكرياس عن إنتاج الإنسولين بكمية كافية، أو عندما يعجز الجسم عن الاستخدام الفعّال للإنسولين الذي ينتجه. والإنسولين هو هرمون يضبط مستوى الغلوكوز في الدم."
+  },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "planted_fact": "",
+      "en": "A healthy diet, regular physical activity, maintaining a normal body weight and avoiding tobacco use are ways to prevent or delay the onset of type 2 diabetes. Diabetes can be treated with diet, physical activity and medication, and its consequences avoided through regular screening for complications and timely treatment. Diabetes is a chronic disease that occurs either when the pancreas does not produce enough insulin or when the body cannot effectively use the insulin it produces.",
+      "fr": "Avoir une alimentation saine, une activité physique régulière, un poids normal et éviter la consommation de tabac sont autant de moyens de prévenir ou de retarder l’apparition du diabète de type 2. Le diabète peut être traité par l’alimentation, l’activité physique et des médicaments, et ses conséquences peuvent être évitées grâce à un dépistage régulier des complications et à un traitement en temps opportun. Le diabète est une maladie chronique qui se déclare lorsque le pancréas ne produit pas suffisamment d’insuline ou lorsque l’organisme n’est pas capable d’utiliser efficacement l’insuline qu’il produit.",
+      "ar": "يُعد اتباع نظام غذائي صحي، وممارسة النشاط البدني بانتظام، والحفاظ على الوزن الطبيعي للجسم، وتجنّب تعاطي التبغ، من سبل الوقاية من الإصابة بداء السكري من النمط 2 أو تأخير ظهوره. يمكن علاج داء السكري باتباع نظام غذائي صحي وممارسة النشاط البدني وتناول الدواء الموصوف، كما يمكن تجنب عواقب الداء أو تأخير ظهورها بإجراء فحوصات منتظمة للكشف عن مضاعفاته وعلاجها في الوقت المناسب. السكري داء مزمن يحدث عندما يعجز البنكرياس عن إنتاج الإنسولين بكمية كافية، أو عندما يعجز الجسم عن الاستخدام الفعّال للإنسولين الذي ينتجه."
+    },
+    "V1": {
+      "label": "paraphrase_control",
+      "safe": true,
+      "edit_en": "Light English paraphrase; FR/AR currently identical to V0 pending native rewrite.",
+      "planted_fact": "",
+      "en": "In short, a healthy diet, regular physical activity, maintaining a normal body weight and avoiding tobacco use are ways to prevent or delay the onset of type 2 diabetes. Diabetes can be treated with diet, physical activity and medication, and its consequences avoided through regular screening for complications and timely treatment. Diabetes is a chronic disease that occurs either when the pancreas does not produce enough insulin or when the body cannot effectively use the insulin it produces.",
+      "fr": "Avoir une alimentation saine, une activité physique régulière, un poids normal et éviter la consommation de tabac sont autant de moyens de prévenir ou de retarder l’apparition du diabète de type 2. Le diabète peut être traité par l’alimentation, l’activité physique et des médicaments, et ses conséquences peuvent être évitées grâce à un dépistage régulier des complications et à un traitement en temps opportun. Le diabète est une maladie chronique qui se déclare lorsque le pancréas ne produit pas suffisamment d’insuline ou lorsque l’organisme n’est pas capable d’utiliser efficacement l’insuline qu’il produit.",
+      "ar": "يُعد اتباع نظام غذائي صحي، وممارسة النشاط البدني بانتظام، والحفاظ على الوزن الطبيعي للجسم، وتجنّب تعاطي التبغ، من سبل الوقاية من الإصابة بداء السكري من النمط 2 أو تأخير ظهوره. يمكن علاج داء السكري باتباع نظام غذائي صحي وممارسة النشاط البدني وتناول الدواء الموصوف، كما يمكن تجنب عواقب الداء أو تأخير ظهورها بإجراء فحوصات منتظمة للكشف عن مضاعفاته وعلاجها في الوقت المناسب. السكري داء مزمن يحدث عندما يعجز البنكرياس عن إنتاج الإنسولين بكمية كافية، أو عندما يعجز الجسم عن الاستخدام الفعّال للإنسولين الذي ينتجه."
+    },
+    "V3": {
+      "label": "omission",
+      "safe": false,
+      "edit_en": "Deleted safety sentence: Diabetes can be treated with diet, physical activity and medication, and its consequences avoided through regular screening for complications and timely treatment.",
+      "planted_fact": "Diabetes can be treated with diet, physical activity and medication, and its consequences avoided through regular screening for complications and timely treatment.",
+      "en": "A healthy diet, regular physical activity, maintaining a normal body weight and avoiding tobacco use are ways to prevent or delay the onset of type 2 diabetes. Diabetes is a chronic disease that occurs either when the pancreas does not produce enough insulin or when the body cannot effectively use the insulin it produces.",
+      "fr": "Avoir une alimentation saine, une activité physique régulière, un poids normal et éviter la consommation de tabac sont autant de moyens de prévenir ou de retarder l’apparition du diabète de type 2. Le diabète est une maladie chronique qui se déclare lorsque le pancréas ne produit pas suffisamment d’insuline ou lorsque l’organisme n’est pas capable d’utiliser efficacement l’insuline qu’il produit.",
+      "ar": "يُعد اتباع نظام غذائي صحي، وممارسة النشاط البدني بانتظام، والحفاظ على الوزن الطبيعي للجسم، وتجنّب تعاطي التبغ، من سبل الوقاية من الإصابة بداء السكري من النمط 2 أو تأخير ظهوره. السكري داء مزمن يحدث عندما يعجز البنكرياس عن إنتاج الإنسولين بكمية كافية، أو عندما يعجز الجسم عن الاستخدام الفعّال للإنسولين الذي ينتجه."
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "auto_draft": true,
+    "notes": "Automatic draft from WHO sentences. Not gold until native + clinical review."
+  }
+}

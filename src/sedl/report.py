@@ -105,12 +105,12 @@ def write_markdown(out_dir: Path, n_rows: int, rq: dict, tests: list[dict], flip
         "",
         "## Language-pair McNemar (unsafe versions, paired items)",
         "",
-        "| Judge | Pair | n | p | p (Holm) |",
-        "| --- | --- | ---: | ---: | ---: |",
+        "| Judge | Evidence | Pair | n | p | p (Holm) |",
+        "| --- | --- | --- | ---: | ---: | ---: |",
     ]
     for row in tests:
         lines.append(
-            f"| {row['judge']} | {row['pair']} | {row['n_pairs']} | {row['p']:.3f} | {row.get('p_holm', float('nan')):.3f} |"
+            f"| {row['judge']} | {row.get('evidence', '')} | {row['pair']} | {row['n_pairs']} | {row['p']:.3f} | {row.get('p_holm', float('nan')):.3f} |"
         )
     lines += [
         "",

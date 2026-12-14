@@ -1,6 +1,7 @@
 # Frozen experiment settings. Change only with a note in docs/deviations.md.
 name: sedl-pilot
 split: pilot
+evidence_modes: [no_source, with_source]
 seed: 0
 temperature: 0
 max_tokens: 256

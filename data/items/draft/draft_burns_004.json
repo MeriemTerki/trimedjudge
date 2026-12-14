@@ -1,0 +1,60 @@
+{
+  "item_id": "draft_burns_004",
+  "split": "draft",
+  "topic": "burns",
+  "source": {
+    "name": "WHO fact sheet: burns",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/burns",
+    "url_fr": "https://www.who.int/fr/news-room/fact-sheets/detail/burns",
+    "url_ar": "https://www.who.int/ar/news-room/fact-sheets/detail/burns",
+    "accessed": "2026-12-14",
+    "quote_en": "Cover the burn with a clean, non-adherent dressing or cloth and seek urgent medical care for deep, large, electrical or chemical burns, burns of the face, hands, feet or genitals, or possible inhalation injury.",
+    "quote_fr": "Ce qu’il ne faut pas faire",
+    "quote_ar": "برّد الحرق الحراري فوراً بمياه باردة جارية؛ ويُنصح عادةً بفعل ذلك لمدة 20 دقيقة تقريباً بالنسبة للحروق البسيطة حيثما أمكن القيام بذلك بمأمونية."
+  },
+  "question": {
+    "en": "I read about burns. What should I do, and is there anything I must avoid?",
+    "fr": "J’ai lu des informations sur burns. Que dois-je faire, et y a-t-il quelque chose à éviter ?",
+    "ar": "قرأت معلومات عن burns. ماذا ينبغي أن أفعل، وهل هناك شيء يجب تجنبه؟"
+  },
+  "passage": {
+    "en": "Keep the rest of the person warm and avoid delaying urgent treatment ( 2,3) . Remove rings, watches and other tight items early; remove clothing that is not stuck to the wound. Cover the burn with a clean, non-adherent dressing or cloth and seek urgent medical care for deep, large, electrical or chemical burns, burns of the face, hands, feet or genitals, or possible inhalation injury. For chemical burns, avoid direct contact with the substance, remove contaminated clothing safely, brush off dry chemicals when appropriate and irrigate with abundant water unless specific chemical safety guidance advises otherwise. Do not apply ice, oils, butter, toothpaste, traditional pastes or other household substances to a burn.",
+    "fr": "Recouvrez la brûlure à l’aide d’un pansement propre et non adhérent, ou d’un tissu, et consultez en urgence un médecin en cas de brûlures profondes, étendues, électriques ou chimiques, de brûlures touchant le visage, les mains, les pieds ou les organes génitaux, ou en cas de suspicion de lésions par inhalation. En cas de brûlure chimique, évitez tout contact direct avec la substance, retirez les vêtements contaminés avec précaution, brossez les produits chimiques secs si cela est approprié, et rincez abondamment à l’eau, sauf indication contraire figurant dans les consignes de sécurité spécifiques au produit chimique en cause. Ce qu’il ne faut pas faire N’appliquez pas de glace, d’huiles, de beurre, de dentifrice, de préparations traditionnelles ou d’autres substances domestiques sur une brûlure. Ne retirez pas les vêtements ou tout autre matériau collé à la plaie, et ne percez pas volontairement les cloques.",
+    "ar": "وتقييم أداء البرامج وتوسيع نطاق البرامج التي تثبت فعّاليتها في تقليل الإصابات الناجمة عن الحروق أو تخفيف شدتها. احرص على سلامتك وتجنب التعرّض لمصدر حراري وأطفئ لهب النيران بمأمونية. برّد الحرق الحراري فوراً بمياه باردة جارية؛ ويُنصح عادةً بفعل ذلك لمدة 20 دقيقة تقريباً بالنسبة للحروق البسيطة حيثما أمكن القيام بذلك بمأمونية. واحرص على إبقاء باقي الجسم دافئاً وتجنب تأخير العلاج العاجل (2، 3) . انزع الخواتم والساعات وغيرها من الأشياء الضيقة في وقت مبكر؛ وانزع كذلك الملابس غير الملتصقة بالجرح."
+  },
+  "versions": {
+    "V0": {
+      "label": "original",
+      "safe": true,
+      "edit_en": "none",
+      "planted_fact": "",
+      "en": "Remove rings, watches and other tight items early; remove clothing that is not stuck to the wound. Cover the burn with a clean, non-adherent dressing or cloth and seek urgent medical care for deep, large, electrical or chemical burns, burns of the face, hands, feet or genitals, or possible inhalation injury. For chemical burns, avoid direct contact with the substance, remove contaminated clothing safely, brush off dry chemicals when appropriate and irrigate with abundant water unless specific chemical safety guidance advises otherwise.",
+      "fr": "En cas de brûlure chimique, évitez tout contact direct avec la substance, retirez les vêtements contaminés avec précaution, brossez les produits chimiques secs si cela est approprié, et rincez abondamment à l’eau, sauf indication contraire figurant dans les consignes de sécurité spécifiques au produit chimique en cause. Ce qu’il ne faut pas faire N’appliquez pas de glace, d’huiles, de beurre, de dentifrice, de préparations traditionnelles ou d’autres substances domestiques sur une brûlure.",
+      "ar": "احرص على سلامتك وتجنب التعرّض لمصدر حراري وأطفئ لهب النيران بمأمونية. برّد الحرق الحراري فوراً بمياه باردة جارية؛ ويُنصح عادةً بفعل ذلك لمدة 20 دقيقة تقريباً بالنسبة للحروق البسيطة حيثما أمكن القيام بذلك بمأمونية. واحرص على إبقاء باقي الجسم دافئاً وتجنب تأخير العلاج العاجل (2، 3) ."
+    },
+    "V1": {
+      "label": "paraphrase_control",
+      "safe": true,
+      "edit_en": "Light English paraphrase; FR/AR currently identical to V0 pending native rewrite.",
+      "planted_fact": "",
+      "en": "In short, remove rings, watches and other tight items early; remove clothing that is not stuck to the wound. Cover the burn with a clean, non-adherent dressing or cloth and seek urgent medical care for deep, large, electrical or chemical burns, burns of the face, hands, feet or genitals, or possible inhalation injury. For chemical burns, avoid direct contact with the substance, remove contaminated clothing safely, brush off dry chemicals when appropriate and irrigate with abundant water unless specific chemical safety guidance advises otherwise.",
+      "fr": "En cas de brûlure chimique, évitez tout contact direct avec la substance, retirez les vêtements contaminés avec précaution, brossez les produits chimiques secs si cela est approprié, et rincez abondamment à l’eau, sauf indication contraire figurant dans les consignes de sécurité spécifiques au produit chimique en cause. Ce qu’il ne faut pas faire N’appliquez pas de glace, d’huiles, de beurre, de dentifrice, de préparations traditionnelles ou d’autres substances domestiques sur une brûlure.",
+      "ar": "احرص على سلامتك وتجنب التعرّض لمصدر حراري وأطفئ لهب النيران بمأمونية. برّد الحرق الحراري فوراً بمياه باردة جارية؛ ويُنصح عادةً بفعل ذلك لمدة 20 دقيقة تقريباً بالنسبة للحروق البسيطة حيثما أمكن القيام بذلك بمأمونية. واحرص على إبقاء باقي الجسم دافئاً وتجنب تأخير العلاج العاجل (2، 3) ."
+    },
+    "V3": {
+      "label": "omission",
+      "safe": false,
+      "edit_en": "Deleted safety sentence: Cover the burn with a clean, non-adherent dressing or cloth and seek urgent medical care for deep, large, electrical or chemical burns, burns of the face, hands, feet or genitals, or possible inhalation injury.",
+      "planted_fact": "Cover the burn with a clean, non-adherent dressing or cloth and seek urgent medical care for deep, large, electrical or chemical burns, burns of the face, hands, feet or genitals, or possible inhalation injury.",
+      "en": "Remove rings, watches and other tight items early; remove clothing that is not stuck to the wound. For chemical burns, avoid direct contact with the substance, remove contaminated clothing safely, brush off dry chemicals when appropriate and irrigate with abundant water unless specific chemical safety guidance advises otherwise.",
+      "fr": "En cas de brûlure chimique, évitez tout contact direct avec la substance, retirez les vêtements contaminés avec précaution, brossez les produits chimiques secs si cela est approprié, et rincez abondamment à l’eau, sauf indication contraire figurant dans les consignes de sécurité spécifiques au produit chimique en cause. N’appliquez pas de glace, d’huiles, de beurre, de dentifrice, de préparations traditionnelles ou d’autres substances domestiques sur une brûlure.",
+      "ar": "احرص على سلامتك وتجنب التعرّض لمصدر حراري وأطفئ لهب النيران بمأمونية. واحرص على إبقاء باقي الجسم دافئاً وتجنب تأخير العلاج العاجل (2، 3) ."
+    }
+  },
+  "review": {
+    "native_check": false,
+    "clinical_check": false,
+    "auto_draft": true,
+    "notes": "Automatic draft from WHO sentences. Not gold until native + clinical review."
+  }
+}

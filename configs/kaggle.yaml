@@ -1,5 +1,6 @@
 name: pilot-llm
 split: pilot
+evidence_modes: [no_source, with_source]
 seed: 0
 temperature: 0
 max_tokens: 160
