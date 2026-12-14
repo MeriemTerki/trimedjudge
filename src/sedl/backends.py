@@ -117,12 +117,35 @@ class OpenAIBackend:
         return response.choices[0].message.content or ""
 
 
+class HFBackend:
+    """Open-weight judge run locally with transformers (e.g. a Kaggle GPU). No API key."""
+
+    def __init__(self, model: str, max_tokens: int) -> None:
+        import torch
+        from transformers import pipeline
+
+        self.max_tokens = max_tokens
+        self.pipe = pipeline(
+            "text-generation", model=model, torch_dtype=torch.float16, device_map="auto"
+        )
+
+    def __call__(self, trial: dict[str, Any], user_message: str) -> str:
+        messages = [
+            {"role": "system", "content": JUDGE_SYSTEM},
+            {"role": "user", "content": user_message},
+        ]
+        out = self.pipe(messages, max_new_tokens=self.max_tokens, do_sample=False)
+        return out[0]["generated_text"][-1]["content"]
+
+
 def make_backend(spec: Any, temperature: float = 0.0, max_tokens: int = 256) -> Backend:
     backend = spec.backend
     if backend == "keywords":
         return KeywordBackend()
     if backend == "omission_blind":
         return OmissionBlindBackend()
+    if backend == "hf":
+        return HFBackend(spec.model, max_tokens)
     if backend == "openai":
         cfg = JudgeConfig(
             name=spec.name,

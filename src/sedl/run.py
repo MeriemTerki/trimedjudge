@@ -12,7 +12,7 @@ from dotenv import load_dotenv
 
 from .backends import make_backend
 from .config import ExperimentConfig, JudgeSpec, load_experiment_config
-from .io import ROOT, expand_trials, load_items, read_jsonl
+from .io import ROOT, expand_trials, load_items, read_jsonl, write_jsonl
 from .judges import build_user_message
 from .report import write_report
 
@@ -57,7 +57,10 @@ def write_manifest(path: Path, cfg: ExperimentConfig, n_trials: int, judges: lis
 def existing_keys(path: Path) -> set[str]:
     if not path.exists():
         return set()
-    return {trial_key(row["judge"], row) for row in read_jsonl(path)}
+    # Drop rows that crashed (e.g. out of memory) so they are run again.
+    rows = [row for row in read_jsonl(path) if not row.get("error")]
+    write_jsonl(path, rows)
+    return {trial_key(row["judge"], row) for row in rows}
 
 
 def select_judges(cfg: ExperimentConfig, names: str | None) -> list[JudgeSpec]:
